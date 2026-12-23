@@ -1,0 +1,8 @@
+enrollment_id,student_email,course_code,status,created_date,duration_hours,format,rejection_reason
+EDU-202609-004,smirnova@example,QA-150,new,2026-09-16,24,online,Невалидный ID заявки
+EDU-202610-0008,,QA-150,new,2026-10-04,24,online,Невалидный e-mail
+EDU-202610-0011,belova@example.com,XX-999,enrolled,2026-10-07,10,online,Курс отсутствует в справочнике
+EDU-202610-0013,titova@example.com,PY-100,enrolled,2026-10-08,-5,online,Отрицательная или нулевая длительность
+edu-202610-0015,morozova@example.com,PY-100,new,2026-10-10,36,online,Невалидный ID заявки
+EDU-2026AA-0016,voronov@example.com,WD-300,new,2026-10-11,60,offline,Невалидный ID заявки
+EDU-202610-0006,smirnova@example.com,PY-100,enrolled,2026-10-02,36,online,Дубликат ID заявки

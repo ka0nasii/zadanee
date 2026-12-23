@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<report>
+  <generated_at>2026-12-23T09:26:36.840000</generated_at>
+  <courses>
+    <course>
+      <code>DA-200</code>
+      <enrollments>1</enrollments>
+      <hours>48.0</hours>
+    </course>
+    <course>
+      <code>PY-100</code>
+      <enrollments>4</enrollments>
+      <hours>144.0</hours>
+    </course>
+    <course>
+      <code>WD-300</code>
+      <enrollments>1</enrollments>
+      <hours>60.0</hours>
+    </course>
+  </courses>
+</report>

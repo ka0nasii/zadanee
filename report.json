@@ -1,0 +1,20 @@
+{
+    "generated_at": "2026-12-23T09:26:36.839000",
+    "data": [
+        {
+            "course_code": "DA-200",
+            "total_enrollments": 1,
+            "total_hours": 48.0
+        },
+        {
+            "course_code": "PY-100",
+            "total_enrollments": 4,
+            "total_hours": 144.0
+        },
+        {
+            "course_code": "WD-300",
+            "total_enrollments": 1,
+            "total_hours": 60.0
+        }
+    ]
+}
